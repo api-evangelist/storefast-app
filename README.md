@@ -1,4 +1,4 @@
-# storefast-app
+# StoreFast
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,130 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-storefast-app is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://storefast.app/
+StoreFast provides a unified platform to manage and publish applications on both the Microsoft Store and the Mac App Store. It enables developers to connect their store accounts, upload builds, track downloads, sales, and reviews, and automate release notes. The service offers dashboards, pricing plans, and tools such as a screen ruler for design work, aiming to simplify the multi‑store publishing workflow for Windows and macOS apps.
+
+**Areas:** Company · AppManagement · MicrosoftStore · MacAppStore · DeveloperTools
+
+## StoreFast on APIs.io
+
+Everything profiled for StoreFast is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/storefast-app/](https://apis.io/providers/storefast-app/)** — or go straight to one of the APIs or properties below.
+
+### APIs (2)
+
+- [StoreFast API](https://apis.io/apis/storefast-app/storefast-api/) — REST API for publishing to the Microsoft Store, supporting app listing and update operations.
+- [StoreFast API](https://apis.io/apis/storefast-app/storefast-app-api/) — StoreFast API as documented publicly. Contract generated from the documentation by API Evangelist (2026-11-26); not the provider's own document.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Storefast App Webhooks](https://apis.io/asyncapis/storefast-app/storefast-app-webhooks/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [GetAppsAppidListingResponse](https://apis.io/schemas/storefast-app/storefast-app-get-apps-appid-listing-response/)
+- [GetReleasesReleaseidResponse](https://apis.io/schemas/storefast-app/storefast-app-get-releases-releaseid-response/)
+- [PatchAppsAppidListingRequest](https://apis.io/schemas/storefast-app/storefast-app-patch-apps-appid-listing-request/)
+- [PatchAppsAppidListingResponse](https://apis.io/schemas/storefast-app/storefast-app-patch-apps-appid-listing-response/)
+- [PostReleasesReleaseidNotesRequest](https://apis.io/schemas/storefast-app/storefast-app-post-releases-releaseid-notes-request/)
+- [PostV10MyApplications9Nblggh4R315SubmissionsResponse](https://apis.io/schemas/storefast-app/storefast-app-post-v10-my-applications9-nblggh4-r315-submissions-response/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Storefast App Context](https://apis.io/jsonld/storefast-app/storefast-app-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [StoreFast API Rules](https://apis.io/rules/storefast-app/storefast-app-rules/)
+
+#### Security (3)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [StoreFast Authentication](https://apis.io/security/storefast-app/storefast-app-authentication/)
+- [StoreFast Domain Security](https://apis.io/security/storefast-app/storefast-app-domain-security/)
+- [StoreFast Vulnerability Disclosure](https://apis.io/security/storefast-app/storefast-app-vulnerability-disclosure/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [StoreFast Plans Pricing](https://apis.io/plans/storefast-app/storefast-app-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://storefast.app/)
+- [Documentation](https://storefast.app/docs)
+- [Getting started](https://storefast.app/docs)
+- [API reference](https://storefast.app/docs/api)
+- [Changelog](https://storefast.app/changelog)
+- [Terms of service](https://storefast.app/terms)
+- [Privacy policy](https://storefast.app/privacy)
+
+## API Evangelist rating
+
+**Kin Score 57.4** — strong · rubric 0.28.0 · scored 2026-11-26
+
+| Facet | Score |
+|---|---|
+| Discoverability | 76.8 |
+| Contract quality | 62.7 |
+| Contract governance | 79.1 |
+| Operational transparency | 31.0 |
+| Developer ergonomics | 40.5 |
+| Access clarity | 50.6 |
+
+**Agent readiness 42.4** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | partial |
+| Rate Limit Signal | — |
+| Event Surface Described | unknown |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+
+**Regulatory alignment 30.4** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/storefast-app/](https://apis.io/providers/storefast-app/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for StoreFast: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/storefast-app/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
